@@ -1,0 +1,26 @@
+C:\Users\Kevin\source\repos\TallerJV\TallerJV\obj\Debug\TallerJV.csproj.AssemblyReference.cache
+C:\Users\Kevin\source\repos\TallerJV\TallerJV\obj\Debug\TallerJV.Administrador.resources
+C:\Users\Kevin\source\repos\TallerJV\TallerJV\obj\Debug\TallerJV.GenerarFacturas.resources
+C:\Users\Kevin\source\repos\TallerJV\TallerJV\obj\Debug\TallerJV.Inicio.resources
+C:\Users\Kevin\source\repos\TallerJV\TallerJV\obj\Debug\TallerJV.Properties.Resources.resources
+C:\Users\Kevin\source\repos\TallerJV\TallerJV\obj\Debug\TallerJV.ServicioTaller.resources
+C:\Users\Kevin\source\repos\TallerJV\TallerJV\obj\Debug\TallerJV.csproj.GenerateResource.cache
+C:\Users\Kevin\source\repos\TallerJV\TallerJV\obj\Debug\TallerJV.csproj.CoreCompileInputs.cache
+C:\Users\Kevin\source\repos\TallerJV\TallerJV\bin\Debug\TallerJV.exe.config
+C:\Users\Kevin\source\repos\TallerJV\TallerJV\bin\Debug\TallerJV.exe
+C:\Users\Kevin\source\repos\TallerJV\TallerJV\bin\Debug\TallerJV.pdb
+C:\Users\Kevin\source\repos\TallerJV\TallerJV\obj\Debug\TallerJV.exe
+C:\Users\Kevin\source\repos\TallerJV\TallerJV\obj\Debug\TallerJV.pdb
+C:\Users\PC\Documents\C#\Taller JV\TallerJV\TallerJV\bin\Debug\TallerJV.exe.config
+C:\Users\PC\Documents\C#\Taller JV\TallerJV\TallerJV\bin\Debug\TallerJV.exe
+C:\Users\PC\Documents\C#\Taller JV\TallerJV\TallerJV\bin\Debug\TallerJV.pdb
+C:\Users\PC\Documents\C#\Taller JV\TallerJV\TallerJV\obj\Debug\TallerJV.csproj.AssemblyReference.cache
+C:\Users\PC\Documents\C#\Taller JV\TallerJV\TallerJV\obj\Debug\TallerJV.Administrador.resources
+C:\Users\PC\Documents\C#\Taller JV\TallerJV\TallerJV\obj\Debug\TallerJV.GenerarFacturas.resources
+C:\Users\PC\Documents\C#\Taller JV\TallerJV\TallerJV\obj\Debug\TallerJV.Inicio.resources
+C:\Users\PC\Documents\C#\Taller JV\TallerJV\TallerJV\obj\Debug\TallerJV.Properties.Resources.resources
+C:\Users\PC\Documents\C#\Taller JV\TallerJV\TallerJV\obj\Debug\TallerJV.ServicioTaller.resources
+C:\Users\PC\Documents\C#\Taller JV\TallerJV\TallerJV\obj\Debug\TallerJV.csproj.GenerateResource.cache
+C:\Users\PC\Documents\C#\Taller JV\TallerJV\TallerJV\obj\Debug\TallerJV.csproj.CoreCompileInputs.cache
+C:\Users\PC\Documents\C#\Taller JV\TallerJV\TallerJV\obj\Debug\TallerJV.exe
+C:\Users\PC\Documents\C#\Taller JV\TallerJV\TallerJV\obj\Debug\TallerJV.pdb

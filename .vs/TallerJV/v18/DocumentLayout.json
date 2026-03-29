@@ -1,0 +1,161 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\Documents\\C#\\Taller JV\\TallerJV\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A57F8A92-E3C1-41D4-A50B-BD982F00C10B}|TallerJV\\TallerJV.csproj|c:\\users\\pc\\documents\\c#\\taller jv\\tallerjv\\tallerjv\\inicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A57F8A92-E3C1-41D4-A50B-BD982F00C10B}|TallerJV\\TallerJV.csproj|solutionrelative:tallerjv\\inicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A57F8A92-E3C1-41D4-A50B-BD982F00C10B}|TallerJV\\TallerJV.csproj|C:\\Users\\PC\\Documents\\C#\\Taller JV\\TallerJV\\tallerjv\\serviciotaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A57F8A92-E3C1-41D4-A50B-BD982F00C10B}|TallerJV\\TallerJV.csproj|solutionrelative:tallerjv\\serviciotaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A57F8A92-E3C1-41D4-A50B-BD982F00C10B}|TallerJV\\TallerJV.csproj|C:\\Users\\PC\\Documents\\C#\\Taller JV\\TallerJV\\tallerjv\\generarfacturas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A57F8A92-E3C1-41D4-A50B-BD982F00C10B}|TallerJV\\TallerJV.csproj|solutionrelative:tallerjv\\generarfacturas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A57F8A92-E3C1-41D4-A50B-BD982F00C10B}|TallerJV\\TallerJV.csproj|C:\\Users\\PC\\Documents\\C#\\Taller JV\\TallerJV\\tallerjv\\generarfacturas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A57F8A92-E3C1-41D4-A50B-BD982F00C10B}|TallerJV\\TallerJV.csproj|solutionrelative:tallerjv\\generarfacturas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A57F8A92-E3C1-41D4-A50B-BD982F00C10B}|TallerJV\\TallerJV.csproj|C:\\Users\\PC\\Documents\\C#\\Taller JV\\TallerJV\\tallerjv\\serviciotaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A57F8A92-E3C1-41D4-A50B-BD982F00C10B}|TallerJV\\TallerJV.csproj|solutionrelative:tallerjv\\serviciotaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A57F8A92-E3C1-41D4-A50B-BD982F00C10B}|TallerJV\\TallerJV.csproj|C:\\Users\\PC\\Documents\\C#\\Taller JV\\TallerJV\\tallerjv\\administrador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A57F8A92-E3C1-41D4-A50B-BD982F00C10B}|TallerJV\\TallerJV.csproj|solutionrelative:tallerjv\\administrador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A57F8A92-E3C1-41D4-A50B-BD982F00C10B}|TallerJV\\TallerJV.csproj|C:\\Users\\PC\\Documents\\C#\\Taller JV\\TallerJV\\tallerjv\\administrador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A57F8A92-E3C1-41D4-A50B-BD982F00C10B}|TallerJV\\TallerJV.csproj|solutionrelative:tallerjv\\administrador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A57F8A92-E3C1-41D4-A50B-BD982F00C10B}|TallerJV\\TallerJV.csproj|C:\\Users\\PC\\Documents\\C#\\Taller JV\\TallerJV\\tallerjv\\inicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A57F8A92-E3C1-41D4-A50B-BD982F00C10B}|TallerJV\\TallerJV.csproj|solutionrelative:tallerjv\\inicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GenerarFacturas.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\C#\\Taller JV\\TallerJV\\TallerJV\\GenerarFacturas.cs",
+              "RelativeDocumentMoniker": "TallerJV\\GenerarFacturas.cs",
+              "ToolTip": "C:\\Users\\PC\\Documents\\C#\\Taller JV\\TallerJV\\TallerJV\\GenerarFacturas.cs",
+              "RelativeToolTip": "TallerJV\\GenerarFacturas.cs",
+              "ViewState": "AgIAAIgAAAAAAAAAAAAcwBIAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T19:36:16.577Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Administrador.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\C#\\Taller JV\\TallerJV\\TallerJV\\Administrador.cs",
+              "RelativeDocumentMoniker": "TallerJV\\Administrador.cs",
+              "ToolTip": "C:\\Users\\PC\\Documents\\C#\\Taller JV\\TallerJV\\TallerJV\\Administrador.cs",
+              "RelativeToolTip": "TallerJV\\Administrador.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAswO4AAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T19:34:25.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ServicioTaller.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\C#\\Taller JV\\TallerJV\\TallerJV\\ServicioTaller.cs",
+              "RelativeDocumentMoniker": "TallerJV\\ServicioTaller.cs",
+              "ToolTip": "C:\\Users\\PC\\Documents\\C#\\Taller JV\\TallerJV\\TallerJV\\ServicioTaller.cs",
+              "RelativeToolTip": "TallerJV\\ServicioTaller.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYBAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T19:33:25.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Inicio.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\C#\\Taller JV\\TallerJV\\TallerJV\\Inicio.cs",
+              "RelativeDocumentMoniker": "TallerJV\\Inicio.cs",
+              "ToolTip": "C:\\Users\\PC\\Documents\\C#\\Taller JV\\TallerJV\\TallerJV\\Inicio.cs",
+              "RelativeToolTip": "TallerJV\\Inicio.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwBwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T19:32:23.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ServicioTaller.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\C#\\Taller JV\\TallerJV\\TallerJV\\ServicioTaller.cs",
+              "RelativeDocumentMoniker": "TallerJV\\ServicioTaller.cs",
+              "ToolTip": "C:\\Users\\PC\\Documents\\C#\\Taller JV\\TallerJV\\TallerJV\\ServicioTaller.cs [Dise\u00F1o]",
+              "RelativeToolTip": "TallerJV\\ServicioTaller.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T19:29:46.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Inicio.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\C#\\Taller JV\\TallerJV\\TallerJV\\Inicio.cs",
+              "RelativeDocumentMoniker": "TallerJV\\Inicio.cs",
+              "ToolTip": "C:\\Users\\PC\\Documents\\C#\\Taller JV\\TallerJV\\TallerJV\\Inicio.cs [Dise\u00F1o]",
+              "RelativeToolTip": "TallerJV\\Inicio.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T19:29:43.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Administrador.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\C#\\Taller JV\\TallerJV\\TallerJV\\Administrador.cs",
+              "RelativeDocumentMoniker": "TallerJV\\Administrador.cs",
+              "ToolTip": "C:\\Users\\PC\\Documents\\C#\\Taller JV\\TallerJV\\TallerJV\\Administrador.cs [Dise\u00F1o]",
+              "RelativeToolTip": "TallerJV\\Administrador.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T19:29:40.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GenerarFacturas.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\C#\\Taller JV\\TallerJV\\TallerJV\\GenerarFacturas.cs",
+              "RelativeDocumentMoniker": "TallerJV\\GenerarFacturas.cs",
+              "ToolTip": "C:\\Users\\PC\\Documents\\C#\\Taller JV\\TallerJV\\TallerJV\\GenerarFacturas.cs [Dise\u00F1o]",
+              "RelativeToolTip": "TallerJV\\GenerarFacturas.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T19:29:31.755Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
